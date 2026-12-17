@@ -1,4 +1,4 @@
-/* ===== Slab Planet — Luxury Link Page ===== */
+/* ===== Monument Planet - Link Page ===== */
 
 *,
 *::before,
@@ -209,6 +209,15 @@ body {
 .link-btn:hover .link-arrow {
   color: var(--color-gold);
   transform: translateX(3px);
+}
+
+/* ===== Hours ===== */
+.hours {
+  margin: 4px 0 28px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  text-align: center;
+  letter-spacing: 0.02em;
 }
 
 /* ===== Footer ===== */
